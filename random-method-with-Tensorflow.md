@@ -1,12 +1,10 @@
-
-
-random中　seed stddev　的意义
+`````random中　seed stddev　的意义
 
 from tensorflow.python.framework import dtypes
 from tensorflow.python.framework import random_seed
 
-$ seed1,seed2 = random_seed.get_seed(seed)
-$ numpy.random.seed(seed 1 if seed is None else seed2)
+     seed1,seed2 = random_seed.get_seed(seed)
+     numpy.random.seed(seed 1 if seed is None else seed2)
 
    　dtype = dtypes.as_dtype(dtype).base_dtype
     if dtype not in (dtypes.uint8, dtypes.float32):
@@ -17,4 +15,6 @@ $ numpy.random.seed(seed 1 if seed is None else seed2)
     else:
       assert images.shape[0] == labels.shape[0], (
           'images.shape: %s labels.shape: %s' % (images.shape, labels.shape))
-      self._num_examples = images.shape[0]
+      self._num_examples = images.shape[0]## ## ## 
+`````
+
